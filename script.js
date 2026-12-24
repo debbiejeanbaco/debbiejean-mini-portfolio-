@@ -59,8 +59,7 @@ function startMusic() {
             .catch(error => {
                 console.error(
                     "Music could not play. Check the audio filename, format, and path:",
-                    error
-                );
+                    error);
             });
 
     }
