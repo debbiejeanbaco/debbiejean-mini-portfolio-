@@ -475,37 +475,14 @@ COMPOSTELA, CEBU ♡</h3>
 
 
     <!-- FAIRY MUSIC -->
-<video id="fairyMusic" style="display:none;" loop playsinline>
-    <source src="fairy-MUSIC.mp4" type="video/mp4">
-</video>
+    <video id="fairyMusic" loop playsinline preload="auto" style="display: none;">
+        <source src="fairy-MUSIC.mp4" type="video/mp4">
+    </video>
 
     <!-- JAVASCRIPT -->
     <script src="script.js"></script>
-<video id="fairyMusic" loop playsinline style="display:none;">
-    <source src="fairy-MUSIC.mp4" type="video/mp4">
-</video>
 
-<button onclick="testFairyMusic()">TEST FAIRY MUSIC</button>
-
-<script>
-function testFairyMusic() {
-    const music = document.getElementById("fairyMusic");
-
-    music.muted = false;
-    music.volume = 1;
-    music.currentTime = 0;
-
-    music.play().then(() => {
-        console.log("Music is playing!");
-    }).catch(error => {
-        alert("Music error: " + error.message);
-        console.log(error);
-    });
-}
-</script>
-
-<script src="script.js"></script>
 </body>
 </html>
-</body>
-</html>
+
+  
