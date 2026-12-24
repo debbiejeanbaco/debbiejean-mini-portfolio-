@@ -197,11 +197,19 @@ if (modeToggle) {
         if (magicWorld && magicWorld.classList.contains("active")) {
 
             exitDebbieverse();
-
+if (fairyMusic) {
+    fairyMusic.pause();
+    fairyMusic.currentTime = 0;
+}
         } else {
 
             enterDebbieverse();
-
+if (fairyMusic) {
+    fairyMusic.currentTime = 0;
+    fairyMusic.play().catch(error => {
+        console.log("Music error:", error);
+    });
+}
         }
 
     });
